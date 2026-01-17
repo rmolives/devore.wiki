@@ -2,11 +2,11 @@
 
 欢迎使用**Devore Language**，本wiki将讲解**Devore Language**的内置过程的用法等。
 
-**Devore Language**采用S-表达式
+**Devore Language**采用S-表达式。
 
 语法：(operator operand1 operand2 ...)
 
 例如：
-* (+ 3 (- 4 5))是3 + (4 - 5)
+* (+ 3 (- 4 5))是+(3, -(4, 5))也就是3 + (4 - 5)
 * (a (b c))是a(b(c))
 
