@@ -12,3 +12,6 @@
 * 真：true
 * 假：false
 * null：nil
+
+# 注释
+使用";xxx"进行注释。
