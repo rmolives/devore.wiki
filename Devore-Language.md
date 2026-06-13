@@ -17,7 +17,6 @@
 使用`;xxx`进行注释。
 
 # REPL
-
 * :exit 退出
 * :load <files> 加载代码
 * :version 查看版本
