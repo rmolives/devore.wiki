@@ -18,6 +18,6 @@
 
 # REPL
 * :exit 退出
-* :load <files> 加载代码
+* :load \<files\> 加载代码
 * :version 查看版本
-* <xxx> 执行代码
+* \<xxx\> 执行代码
