@@ -17,8 +17,8 @@
 使用`;xxx`进行注释。
 
 # REPL
-* :help 获取帮助
+* :help 显示帮助
+* :version 显示版本
+* :load FILE 加载文件, 可一次加载多个
 * :exit 退出
-* :load \<files\> 加载代码
-* :version 查看版本
-* \<xxx\> 执行代码
+* \<code\> 执行代码
