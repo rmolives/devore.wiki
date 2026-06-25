@@ -28,8 +28,8 @@
 # http-get-string
 * 作用：访问http/https，并返回string，并采用特定编码格式|使用headers
 * 参数数量：2
-* 参数作用：url、编码格式|headers
-* 参数类型：string、string|table
+* 参数作用：url、[编码格式|headers]
+* 参数类型：string、[string|table]
 * 返回值：string
 * 返回类型：string
 * 示例：(http-get-string "http://127.0.0.1/" "UTF-8")
