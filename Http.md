@@ -3,7 +3,7 @@
 * 参数数量：1
 * 参数作用：url
 * 参数类型：string
-* 返回值：{"status"=<status>, "headers"=<headers>, "headers"=<headers>}
+* 返回值：{"status"=\<status\>, "headers"=\<headers\>, "body"=\<body\>}
 * 返回类型：table
 * 示例：(http-get "http://127.0.0.1/")
 
@@ -12,7 +12,7 @@
 * 参数数量：1
 * 参数作用：url、headers
 * 参数类型：string、table
-* 返回值：{"status"=<status>, "headers"=<headers>, "headers"=<headers>}
+* 返回值：{"status"=\<status\>, "headers"=\<headers\>, "body"=\<body\>}
 * 返回类型：table
 * 示例：(http-get "http://127.0.0.1/" (table ["a" 3]))
 
