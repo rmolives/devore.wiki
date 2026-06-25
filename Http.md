@@ -49,7 +49,7 @@
 * 参数作用：url
 * 参数类型：string
 * 返回值：binary
-* 返回类型：binary
+* 返回类型：list
 * 示例：(http-get-binary "http://127.0.0.1/")
 
 # http-get-binary
@@ -58,5 +58,5 @@
 * 参数作用：url、headers
 * 参数类型：string、table
 * 返回值：binary
-* 返回类型：binary
+* 返回类型：list
 * 示例：(http-get-binary "http://127.0.0.1/" (table ["a" 3]))
