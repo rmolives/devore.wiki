@@ -1,3 +1,5 @@
+需要导入模块：http
+
 # http-get
 * 作用：访问http/https，并返回详细信息
 * 参数数量：1
